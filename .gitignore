@@ -1,0 +1,15 @@
+# Database runtime & session files (otomatis dibuat ulang oleh includes/db.php)
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+database/sessions/*
+!database/.htaccess
+
+# Uploaded runtime files
+uploads/*
+!uploads/.gitkeep
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/

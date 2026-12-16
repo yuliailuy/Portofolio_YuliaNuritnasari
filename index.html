@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portofolio resmi Yulia Nuritnasari (Lia) — Mahasiswa Jurusan Ilmu Komputer, Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), Universitas Lampung (Unila)." />
+  <title>Yulia Nuritnasari — Portofolio Mahasiswa Ilmu Komputer Unila</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Display) & Plus Jakarta Sans (Clean Modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Skip Link untuk Aksesibilitas -->
+  <a href="#beranda" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Header & Navigasi -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Yulia Nuritnasari">
+        <span class="brand-mark">YN</span>
+        <span class="brand-name">Yulia Nuritnasari</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#keahlian" class="nav-link">Keahlian</a>
+        <a href="#portofolio" class="nav-link">Portofolio</a>
+        <a href="#pengalaman" class="nav-link">Pengalaman</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ubah tema warna"
+          title="Ubah Mode Terang/Gelap">
+          <!-- Ikon Bulan (Light Mode) -->
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <!-- Ikon Matahari (Dark Mode) -->
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="#kontak" class="btn btn-primary btn-sm desktop-cta">Hubungi Saya</a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false"
+          aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <nav class="nav-mobile" id="mobileNav" aria-label="Navigasi seluler">
+      <div class="container nav-mobile-inner">
+        <a href="#tentang" class="mobile-link">Tentang Saya</a>
+        <a href="#keahlian" class="mobile-link">Keahlian & Layanan</a>
+        <a href="#portofolio" class="mobile-link">Portofolio Pilihan</a>
+        <a href="#pengalaman" class="mobile-link">Pengalaman & Pendidikan</a>
+        <a href="#kontak" class="mobile-link">Kontak</a>
+        <a href="#kontak" class="btn btn-primary mobile-cta">Mulai Kolaborasi</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="beranda">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="heroAvailability">Mahasiswa Ilmu Komputer Unila • Terbuka untuk magang &amp; kolaborasi</span>
+          </div>
+
+          <h1 class="hero-title">
+            Halo, saya <span class="highlight-italic" id="heroName">Yulia Nuritnasari</span> — <span
+              id="heroTitleText">mahasiswa Ilmu Komputer yang membangun solusi digital.</span>
+          </h1>
+
+          <p class="hero-subtitle" id="heroSubtitle">
+            <!-- UBAH DESKRIPSI SINGKAT ANDA DI SINI -->
+            Mahasiswa Jurusan <strong>Ilmu Komputer</strong>, <strong>Fakultas Matematika dan Ilmu Pengetahuan Alam
+              (FMIPA)</strong>, <strong>Universitas Lampung (Unila)</strong>. Berfokus pada pengembangan web, rekayasa
+            perangkat lunak, serta desain antarmuka (UI/UX) yang rapi, responsif, dan bermanfaat.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portofolio" class="btn btn-primary">
+              <span>Lihat Portofolio</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#tentang" class="btn btn-outline">Kenali Lebih Dekat</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Ringkasan pencapaian">
+            <div class="stat-item">
+              <span class="stat-number">S1</span>
+              <span class="stat-label">Ilmu Komputer Unila</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Proyek &amp; Praktikum</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Semangat Belajar</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Profil / Frame Foto Editorial -->
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img src="lia.jpg" alt="Foto profil Yulia Nuritnasari" class="portrait-img" id="heroPortraitImg" />
+            </div>
+
+            <div class="floating-badge badge-top">
+              <span class="badge-icon" aria-hidden="true">✦</span>
+              <div>
+                <strong>Program Studi</strong>
+                <span>Ilmu Komputer (FMIPA)</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom">
+              <span class="badge-icon secondary" aria-hidden="true">◉</span>
+              <div>
+                <strong>Universitas</strong>
+                <span>Universitas Lampung</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TENTANG SAYA ==================== -->
+    <section class="section section-alt" id="tentang">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Tentang Saya</span>
+          <h2 class="section-title">Mengenal <em>Yulia Nuritnasari</em> lebih dekat</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p class="lead-text" id="aboutLead">
+              Sebagai mahasiswa Ilmu Komputer, saya percaya teknologi terbaik lahir dari perpaduan logika pemrograman
+              yang kuat dan desain yang ramah bagi penggunanya.
+            </p>
+            <p id="aboutP1">
+              Halo! Nama saya <strong>Yulia Nuritnasari</strong>, biasa dipanggil <strong>Lia</strong>. Saat ini saya
+              menempuh pendidikan S1 di <strong>Jurusan Ilmu Komputer, Fakultas Matematika dan Ilmu Pengetahuan Alam
+                (FMIPA), Universitas Lampung (Unila)</strong>. Saya memiliki minat besar pada pengembangan web,
+              perancangan sistem, basis data, dan desain antarmuka (UI/UX).
+            </p>
+            <p id="aboutP2">
+              Melalui perkuliahan, praktikum, dan berbagai proyek mandiri maupun tim, saya terus mengasah kemampuan
+              problem solving, menulis kode yang terstruktur, serta membangun solusi digital yang mudah digunakan oleh
+              masyarakat maupun lingkungan kampus.
+            </p>
+
+            <div class="about-values">
+              <div class="value-chip">
+                <span class="value-dot"></span>
+                <span>Problem Solving</span>
+              </div>
+              <div class="value-chip">
+                <span class="value-dot"></span>
+                <span>Kolaborasi Tim</span>
+              </div>
+              <div class="value-chip">
+                <span class="value-dot"></span>
+                <span>Cepat Belajar Teknologi Baru</span>
+              </div>
+              <div class="value-chip">
+                <span class="value-dot"></span>
+                <span>Rapi &amp; Terstruktur</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="profile-card reveal" aria-label="Biodata singkat">
+            <h3 class="profile-card-title">Ringkasan Profil</h3>
+            <dl class="profile-list">
+              <div class="profile-row">
+                <dt>Nama Lengkap</dt>
+                <dd id="profCardName">Yulia Nuritnasari (Lia)</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Universitas</dt>
+                <dd id="profCardUniv">Universitas Lampung (Unila)</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Fakultas</dt>
+                <dd id="profCardFaculty">Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA)</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Jurusan</dt>
+                <dd id="profCardMajor">Ilmu Komputer (S1)</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Domisili</dt>
+                <dd id="profCardLocation">Bandar Lampung, Indonesia</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Email</dt>
+                <dd><a href="mailto:yuliailuy6@email.com" id="profCardEmail">yuliailuy6@email.com</a></dd>
+              </div>
+              <div class="profile-row">
+                <dt>Status</dt>
+                <dd><span class="tag-available" id="profCardStatus">Terbuka untuk Magang &amp; Kolaborasi</span></dd>
+              </div>
+            </dl>
+            <button type="button" class="btn btn-outline btn-full" id="printCvBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              <span>Cetak / Simpan sebagai PDF</span>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KEAHLIAN & BIDANG MINAT ==================== -->
+    <section class="section" id="keahlian">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Keahlian &amp; Bidang Minat</span>
+          <h2 class="section-title">Kompetensi di bidang <em>Ilmu Komputer</em></h2>
+          <p class="section-desc">
+            Bekal dasar ilmu komputasi, pengembangan aplikasi web, dan desain antarmuka yang saya pelajari di bangku
+            kuliah maupun eksplorasi mandiri.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3>Pengembangan Web</h3>
+            <p>
+              Membangun halaman web responsif dan sistem informasi berbasis web menggunakan HTML5, CSS3, JavaScript,
+              serta PHP dengan struktur kode yang rapi.
+            </p>
+            <ul class="service-tags">
+              <li>HTML5 &amp; CSS3</li>
+              <li>JavaScript</li>
+              <li>PHP &amp; Laravel</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3>Pemrograman &amp; Basis Data</h3>
+            <p>
+              Menerapkan logika algoritma, struktur data, pemrograman berorientasi objek (OOP), serta perancangan basis
+              data relasional untuk kebutuhan aplikasi.
+            </p>
+            <ul class="service-tags">
+              <li>C++ &amp; Python</li>
+              <li>MySQL</li>
+              <li>Algoritma &amp; OOP</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
+                <circle cx="11" cy="11" r="2"></circle>
+              </svg>
+            </div>
+            <h3>Desain Antarmuka (UI/UX)</h3>
+            <p>
+              Merancang wireframe, alur pengguna (user flow), dan prototipe interaktif agar perangkat lunak tidak hanya
+              berfungsi baik tetapi juga nyaman digunakan.
+            </p>
+            <ul class="service-tags">
+              <li>Figma</li>
+              <li>Wireframing</li>
+              <li>Prototyping</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Bar Keahlian & Perangkat -->
+        <div class="skills-panel reveal">
+          <div class="skills-bars">
+            <h3 class="subsection-title">Tingkat Penguasaan</h3>
+            <div id="skillsBarsList">
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>HTML5, CSS3 &amp; Responsive Web</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>Pemrograman (C++ / Python / JavaScript)</span>
+                  <span>84%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-width="84"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>Basis Data (MySQL) &amp; Pengembangan Back-End</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-width="80"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>UI/UX Design &amp; Wireframing (Figma)</span>
+                  <span>86%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-width="86"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tools-box">
+            <h3 class="subsection-title">Bahasa &amp; Teknologi</h3>
+            <div class="tools-cloud" id="toolsCloud">
+              <span class="tool-pill">HTML5</span>
+              <span class="tool-pill">CSS3</span>
+              <span class="tool-pill">JavaScript</span>
+              <span class="tool-pill">PHP</span>
+              <span class="tool-pill">C++</span>
+              <span class="tool-pill">Python</span>
+              <span class="tool-pill">MySQL</span>
+              <span class="tool-pill">Git &amp; GitHub</span>
+              <span class="tool-pill">Figma</span>
+              <span class="tool-pill">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PORTOFOLIO PILIHAN ==================== -->
+    <section class="section section-alt" id="portofolio">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">Portofolio Pilihan</span>
+            <h2 class="section-title">Proyek kuliah &amp; <em>karya mandiri</em></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter kategori proyek">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab"
+              aria-selected="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="sistem" role="tab"
+              aria-selected="false">Sistem</button>
+            <button type="button" class="filter-btn" data-filter="uiux" role="tab" aria-selected="false">UI/UX</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Proyek 1 -->
+          <article class="project-card reveal" data-category="web" data-project-id="1" tabindex="0">
+            <div class="project-thumb thumb-terracotta">
+              <div class="mockup-window">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-line lg"></div>
+                  <div class="mockup-line md"></div>
+                  <div class="mockup-blocks">
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Web Development</span>
+              <h3>Web Manajemen Jadwal Kuliah &amp; Tugas</h3>
+              <p>Aplikasi web ringan untuk membantu mahasiswa mencatat jadwal mata kuliah, praktikum, dan tenggat tugas.
+              </p>
+              <span class="project-link-text">Lihat detail studi kasus →</span>
+            </div>
+          </article>
+
+          <!-- Proyek 2 -->
+          <article class="project-card reveal" data-category="uiux" data-project-id="2" tabindex="0">
+            <div class="project-thumb thumb-sage">
+              <div class="mockup-mobile-wrap">
+                <div class="mockup-phone">
+                  <div class="phone-notch"></div>
+                  <div class="phone-card"></div>
+                  <div class="phone-rows"><span></span><span></span></div>
+                </div>
+              </div>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">UI/UX Design</span>
+              <h3>Prototipe Aplikasi Informasi Kampus</h3>
+              <p>Desain antarmuka mobile untuk mengakses pengumuman akademik, lokasi gedung fakultas, dan info kegiatan.
+              </p>
+              <span class="project-link-text">Lihat detail studi kasus →</span>
+            </div>
+          </article>
+
+          <!-- Proyek 3 -->
+          <article class="project-card reveal" data-category="sistem" data-project-id="3" tabindex="0">
+            <div class="project-thumb thumb-sand">
+              <div class="mockup-brand">
+                <div class="brand-circle">DB</div>
+                <div class="brand-palette">
+                  <span style="background:#b85d43"></span>
+                  <span style="background:#4a6b5d"></span>
+                  <span style="background:#2b2623"></span>
+                </div>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Sistem &amp; Basis Data</span>
+              <h3>Sistem Inventaris Laboratorium Komputer</h3>
+              <p>Sistem pencatatan perangkat keras, riwayat peminjaman alat praktikum, dan laporan kondisi berbasis
+                MySQL.</p>
+              <span class="project-link-text">Lihat detail studi kasus →</span>
+            </div>
+          </article>
+
+          <!-- Proyek 4 -->
+          <article class="project-card reveal" data-category="web" data-project-id="4" tabindex="0">
+            <div class="project-thumb thumb-slate">
+              <div class="mockup-window">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-grid-3">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                  <div class="mockup-line full"></div>
+                </div>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Web Development</span>
+              <h3>Portal Pendaftaran Seminar Teknologi Kampus</h3>
+              <p>Landing page responsif untuk informasi acara, daftar pembicara, dan formulir registrasi peserta daring.
+              </p>
+              <span class="project-link-text">Lihat detail studi kasus →</span>
+            </div>
+          </article>
+
+          <!-- Proyek 5 -->
+          <article class="project-card reveal" data-category="uiux" data-project-id="5" tabindex="0">
+            <div class="project-thumb thumb-rose">
+              <div class="mockup-window">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-split">
+                    <div class="split-side"></div>
+                    <div class="split-main">
+                      <span></span>
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">UI/UX Design</span>
+              <h3>Redesign Dashboard E-Learning Mahasiswa</h3>
+              <p>Penyederhanaan tampilan kelas daring agar progres materi, absensi, dan pengumpulan tugas mudah
+                dipantau.</p>
+              <span class="project-link-text">Lihat detail studi kasus →</span>
+            </div>
+          </article>
+
+          <!-- Proyek 6 -->
+          <article class="project-card reveal" data-category="sistem" data-project-id="6" tabindex="0">
+            <div class="project-thumb thumb-olive">
+              <div class="mockup-editorial">
+                <span>CRUD</span>
+                <strong>Aplikasi Kasir</strong>
+              </div>
+              <span class="project-year">2024</span>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Sistem &amp; Pemrograman</span>
+              <h3>Aplikasi Pencatatan Penjualan UMKM</h3>
+              <p>Proyek pemrograman terstruktur untuk mengelola stok produk, transaksi harian, dan rekap laporan
+                penjualan.</p>
+              <span class="project-link-text">Lihat detail studi kasus →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PENGALAMAN & PENDIDIKAN ==================== -->
+    <section class="section" id="pengalaman">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Perjalanan Akademik</span>
+          <h2 class="section-title">Pengalaman &amp; <em>Pendidikan</em></h2>
+        </div>
+
+        <div class="timeline-columns">
+          <!-- Kolom Pengalaman -->
+          <div class="timeline-col reveal">
+            <h3 class="timeline-heading">
+              <span class="heading-badge">01</span>
+              Pengalaman &amp; Aktivitas
+            </h3>
+
+            <div class="timeline-list" id="experienceList">
+              <article class="timeline-item">
+                <span class="timeline-period">Aktif — Sekarang</span>
+                <h4>Pengembang Proyek Web &amp; Tugas Tim</h4>
+                <p class="timeline-org">Jurusan Ilmu Komputer — Universitas Lampung</p>
+                <p>
+                  Merancang dan mengembangkan berbagai proyek praktikum maupun mandiri, mulai dari landing page
+                  responsif, sistem informasi berbasis basis data, hingga prototipe UI/UX.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-period">Kegiatan Kampus</span>
+                <h4>Aktif dalam Kepanitiaan &amp; Organisasi Mahasiswa</h4>
+                <p class="timeline-org">Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) — Unila</p>
+                <p>
+                  Berkolaborasi dalam penyelenggaraan acara kemahasiswaan, pengelolaan informasi publikasi digital, dan
+                  kerja sama lintas divisi.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-period">Pengembangan Diri</span>
+                <h4>Peserta Seminar &amp; Workshop Teknologi</h4>
+                <p class="timeline-org">Komunitas &amp; Acara IT</p>
+                <p>
+                  Rutin mengikuti pelatihan pemrograman web, pengenalan pengembangan perangkat lunak modern, dan diskusi
+                  karier di bidang teknologi informasi.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Kolom Pendidikan & Sertifikasi -->
+          <div class="timeline-col reveal">
+            <h3 class="timeline-heading">
+              <span class="heading-badge">02</span>
+              Pendidikan &amp; Pelatihan
+            </h3>
+
+            <div class="timeline-list" id="educationList">
+              <article class="timeline-item">
+                <span class="timeline-period">Sekarang</span>
+                <h4>S1 Ilmu Komputer</h4>
+                <p class="timeline-org">Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), Universitas Lampung
+                  (Unila)</p>
+                <p>
+                  Mempelajari dasar-dasar ilmu komputer meliputi Algoritma &amp; Pemrograman, Struktur Data, Basis Data,
+                  Rekayasa Perangkat Lunak, Pemrograman Web, serta Interaksi Manusia dan Komputer.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-period">Pelatihan</span>
+                <h4>Pemrograman Web Modern (Front-End &amp; Dasar Back-End)</h4>
+                <p class="timeline-org">Pembelajaran Mandiri &amp; Praktikum</p>
+                <p>
+                  Mendalami HTML5 semantik, CSS Grid &amp; Flexbox, interaktivitas JavaScript, PHP dasar, serta version
+                  control dengan Git &amp; GitHub.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-period">Workshop</span>
+                <h4>Fundamental UI/UX Design</h4>
+                <p class="timeline-org">Workshop &amp; Eksplorasi Desain</p>
+                <p>
+                  Mempelajari analisis kebutuhan pengguna, penyusunan user flow, wireframing, dan prototyping antarmuka
+                  menggunakan Figma.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONI ==================== -->
+    <section class="section section-alt" id="testimoni">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Apresiasi</span>
+          <h2 class="section-title">Kata rekan <em>kuliah &amp; tim</em></h2>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <blockquote class="testimonial-card reveal">
+            <p>
+              “Lia sangat teliti saat mengerjakan tugas proyek kelompok. Tampilan web yang dibuat selalu rapi,
+              responsif,
+              dan selesai tepat waktu sebelum tenggat.”
+            </p>
+            <footer>
+              <strong>Rina Kartika</strong>
+              <span>Rekan Tim Proyek Kuliah</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p>
+              “Mudah diajak berdiskusi dan cepat memahami alur sistem. Lia selalu siap membantu memecahkan masalah saat
+              tim menghadapi kendala teknis maupun desain.”
+            </p>
+            <footer>
+              <strong>Dimas Pratama</strong>
+              <span>Koordinator Acara Kampus</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p>
+              “Kerja sama yang menyenangkan! Lia mampu menerjemahkan konsep proyek sederhana menjadi tampilan antarmuka
+              yang profesional dan mudah dipahami pengguna.”
+            </p>
+            <footer>
+              <strong>Nadia Putri</strong>
+              <span>Rekan Organisasi Mahasiswa</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KONTAK ==================== -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Mari Terhubung</span>
+            <h2 class="section-title">Tertarik berdiskusi atau <em>berkolaborasi?</em></h2>
+            <p class="contact-lead">
+              Jangan ragu untuk menghubungi saya terkait peluang magang, proyek kolaborasi, tugas tim, atau sekadar
+              bertukar wawasan seputar dunia Ilmu Komputer dan pengembangan web.
+            </p>
+
+            <div class="contact-methods">
+              <a href="mailto:yuliailuy6@email.com" class="contact-method" id="contactEmailLink">
+                <span class="method-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="method-label">Email</span>
+                  <strong id="contactEmailText">yuliailuy6@email.com</strong>
+                </div>
+              </a>
+
+              <a href="tel:+6285788707681" class="contact-method" id="contactPhoneLink">
+                <span class="method-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="method-label">WhatsApp / Telepon</span>
+                  <strong id="contactPhoneText">+62 857-8870-7681</strong>
+                </div>
+              </a>
+
+              <div class="contact-method">
+                <span class="method-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="method-label">Lokasi</span>
+                  <strong id="contactLocationText">Bandar Lampung, Lampung</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links" aria-label="Media sosial">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill"
+                id="socialLinkedin">LinkedIn</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill"
+                id="socialInstagram">Instagram</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill"
+                id="socialGithub">GitHub</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Kirim Pesan</h3>
+
+            <div class="form-group">
+              <label for="senderName">Nama Lengkap</label>
+              <input type="text" id="senderName" name="name" placeholder="Masukkan nama Anda" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Alamat Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="nama@email.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderSubject">Subjek</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Misal: Penawaran Proyek / Kolaborasi"
+                required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" name="message" rows="4"
+                placeholder="Ceritakan singkat mengenai kebutuhan atau pertanyaan Anda..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Kirim Pesan Sekarang</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">YN</span>
+        <div>
+          <strong>Yulia Nuritnasari</strong>
+          <p>Mahasiswa Jurusan Ilmu Komputer, Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) — Universitas
+            Lampung.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#portofolio">Portofolio</a>
+        <a href="#kontak">Kontak</a>
+        <a href="admin/login.php">Admin</a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> Yulia Nuritnasari. Dibuat dengan penuh ketelitian.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Tombol Kembali ke Atas -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ==================== MODAL DETAIL PROYEK ==================== -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup jendela detail">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-content">
+        <span class="modal-category" id="modalCategory">Kategori</span>
+        <h3 class="modal-title" id="modalTitle">Judul Proyek</h3>
+        <p class="modal-meta" id="modalMeta">Tahun • Peran</p>
+
+        <div class="modal-section">
+          <h4>Ringkasan &amp; Tantangan</h4>
+          <p id="modalChallenge"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Solusi &amp; Hasil</h4>
+          <p id="modalSolution"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Teknologi &amp; Perangkat</h4>
+          <div class="modal-tags" id="modalTags"></div>
+        </div>
+
+        <div class="modal-footer">
+          <a href="#kontak" class="btn btn-primary" id="modalContactBtn">Diskusikan Proyek Serupa</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="modalDemoBtn"
+            style="display:none;">Buka Demo / Repo ↗</a>
+          <button type="button" class="btn btn-outline" id="modalDismissBtn">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
